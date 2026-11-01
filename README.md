@@ -28,9 +28,9 @@
 </div>
 
 <!-- DAILY_SPOTLIGHT_START -->
-> ### ⚡ Daily Cloud Platform Architecture Spotlight • 2026-10-31
-> **Active Focus:** `Declarative GitOps Continuous Delivery with ArgoCD & Helm 3` (GitOps & Microservices)  
-> *Establishing Git as the Single Source of Truth (SSOT) for AKS clusters. Utilizing ArgoCD sync waves and automated self-healing to reduce MTTR from hours to under 3 minutes.*  
+> ### ⚡ Daily Cloud Platform Architecture Spotlight • 2026-11-01
+> **Active Focus:** `Terraform Remote State Lease Locking in Azure Blob Storage` (Infrastructure as Code)  
+> *Hardening collaborative Terraform workflows across distributed engineering teams by utilizing native Azure Blob leases for distributed mutex locking and Blob versioning for point-in-time disaster recovery.*  
 > 📌 *Senior Azure DevOps Engineer at **Vega Intelli Soft Pvt. Ltd.** • Available on **1 Month Notice Period (30 Days)*** • [Explore Architecture Log ➔](daily_devops_knowledge_log.md)
 <!-- DAILY_SPOTLIGHT_END -->
 
