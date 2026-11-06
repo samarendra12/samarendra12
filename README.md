@@ -28,9 +28,9 @@
 </div>
 
 <!-- DAILY_SPOTLIGHT_START -->
-> ### ⚡ Daily Cloud Platform Architecture Spotlight • 2026-11-05
-> **Active Focus:** `AKS Pod Eviction Resilience via LimitRanges & ResourceQuotas` (Kubernetes Orchestration)  
-> *Preventing noisy neighbor memory starvation and sudden pod OOMKills in AKS by configuring explicit container CPU/memory requests, limits, and cluster-level LimitRanges.*  
+> ### ⚡ Daily Cloud Platform Architecture Spotlight • 2026-11-06
+> **Active Focus:** `Shift-Left IaC Security Gating with TFSec & Gitleaks in CI/CD` (DevSecOps & Compliance)  
+> *Embedding automated secret detection and CIS Azure Foundation benchmark misconfiguration scanning directly into Azure DevOps multi-stage YAML pipelines before pull request approval.*  
 > 📌 *Senior Azure DevOps Engineer at **Vega Intelli Soft Pvt. Ltd.** • Available on **1 Month Notice Period (30 Days)*** • [Explore Architecture Log ➔](daily_devops_knowledge_log.md)
 <!-- DAILY_SPOTLIGHT_END -->
 
