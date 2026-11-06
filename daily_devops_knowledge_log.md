@@ -160,3 +160,18 @@ spec:
 - **Engineer:** [Samarendra Kumar](https://github.com/samarendra12) (Senior Azure DevOps Engineer at Vega Intelli Soft)
 - **Status:** Available on 1 Month Notice Period (30 Days)
 ---
+
+### 🗓️ [2026-11-06 10:01 IST] Shift-Left IaC Security Gating with TFSec & Gitleaks in CI/CD
+- **Domain:** `DevSecOps & Compliance`
+- **Architectural Principle:** Embedding automated secret detection and CIS Azure Foundation benchmark misconfiguration scanning directly into Azure DevOps multi-stage YAML pipelines before pull request approval.
+- **Production Reference Code:**
+```bash
+- task: Bash@3
+  displayName: "TFSec Scan"
+  inputs:
+    targetType: "inline"
+    script: "tfsec . --concise --include-passed"
+```
+- **Engineer:** [Samarendra Kumar](https://github.com/samarendra12) (Senior Azure DevOps Engineer at Vega Intelli Soft)
+- **Status:** Available on 1 Month Notice Period (30 Days)
+---
