@@ -211,3 +211,22 @@ terraform {
 - **Engineer:** [Samarendra Kumar](https://github.com/samarendra12) (Senior Azure DevOps Engineer at Vega Intelli Soft)
 - **Status:** Available on 1 Month Notice Period (30 Days)
 ---
+
+### 🗓️ [2026-11-08 08:45 IST] Terraform Remote State Lease Locking in Azure Blob Storage
+- **Domain:** `Infrastructure as Code`
+- **Architectural Principle:** Hardening collaborative Terraform workflows across distributed engineering teams by utilizing native Azure Blob leases for distributed mutex locking and Blob versioning for point-in-time disaster recovery.
+- **Production Reference Code:**
+```bash
+terraform {
+  backend "azurerm" {
+    resource_group_name  = "rg-terraform-mgmt-prod"
+    storage_account_name = "sttfstateprod01"
+    container_name       = "tfstate-platform"
+    key                  = "production.terraform.tfstate"
+    use_azuread_auth     = true
+  }
+}
+```
+- **Engineer:** [Samarendra Kumar](https://github.com/samarendra12) (Senior Azure DevOps Engineer at Vega Intelli Soft)
+- **Status:** Available on 1 Month Notice Period (30 Days)
+---
