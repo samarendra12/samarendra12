@@ -28,9 +28,9 @@
 </div>
 
 <!-- DAILY_SPOTLIGHT_START -->
-> ### ⚡ Daily Cloud Platform Architecture Spotlight • 2026-11-16
-> **Active Focus:** `FinOps Cloud Cost Optimization with AKS Spot Node Pools & VM Scheduling` (FinOps & Cloud Economics)  
-> *Achieving 38% non-production cloud cost reduction ($140K/yr savings) by moving asynchronous batch workloads to AKS Spot node pools and scheduling off-hour VM deallocations via PowerShell runbooks.*  
+> ### ⚡ Daily Cloud Platform Architecture Spotlight • 2026-11-17
+> **Active Focus:** `Zero-Trust Secret Injection Using Azure Key Vault CSI Driver in AKS` (Cloud Security & Identity)  
+> *Eliminating hardcoded secrets from environment variables and config maps by mounting Azure Key Vault secrets as ephemeral in-memory tmpfs volumes using Managed Identity.*  
 > 📌 *Senior Azure DevOps Engineer at **Vega Intelli Soft Pvt. Ltd.** • Available on **1 Month Notice Period (30 Days)*** • [Explore Architecture Log ➔](daily_devops_knowledge_log.md)
 <!-- DAILY_SPOTLIGHT_END -->
 

@@ -308,3 +308,40 @@ az aks nodepool add --resource-group rg-aks --cluster-name aks-prod --name spotp
 - **Engineer:** [Samarendra Kumar](https://github.com/samarendra12) (Senior Azure DevOps Engineer at Vega Intelli Soft)
 - **Status:** Available on 1 Month Notice Period (30 Days)
 ---
+
+### 🗓️ [2026-11-16 10:55 IST] FinOps Cloud Cost Optimization with AKS Spot Node Pools & VM Scheduling
+- **Domain:** `FinOps & Cloud Economics`
+- **Architectural Principle:** Achieving 38% non-production cloud cost reduction ($140K/yr savings) by moving asynchronous batch workloads to AKS Spot node pools and scheduling off-hour VM deallocations via PowerShell runbooks.
+- **Production Reference Code:**
+```bash
+az aks nodepool add --resource-group rg-aks --cluster-name aks-prod --name spotpool --priority Spot --eviction-policy Delete --spot-max-price -1 --enable-cluster-autoscaler --min-count 1 --max-count 5
+```
+- **Engineer:** [Samarendra Kumar](https://github.com/samarendra12) (Senior Azure DevOps Engineer at Vega Intelli Soft)
+- **Status:** Available on 1 Month Notice Period (30 Days)
+---
+
+### 🗓️ [2026-11-16] Production Cloud Architecture Curation
+- **Focus:** Declarative GitOps Continuous Delivery & Zero-Trust Hub-and-Spoke Networking
+- **Status:** Validated for Enterprise Deployment
+- **Engineer:** Samarendra Kumar | Senior Azure DevOps Engineer (Vega Intelli Soft)
+---
+
+### 🗓️ [2026-11-17 10:28 IST] Zero-Trust Secret Injection Using Azure Key Vault CSI Driver in AKS
+- **Domain:** `Cloud Security & Identity`
+- **Architectural Principle:** Eliminating hardcoded secrets from environment variables and config maps by mounting Azure Key Vault secrets as ephemeral in-memory tmpfs volumes using Managed Identity.
+- **Production Reference Code:**
+```bash
+apiVersion: secrets-store.csi.x-k8s.io/v1
+kind: SecretProviderClass
+metadata:
+  name: azure-kv-sync
+spec:
+  provider: azure
+  parameters:
+    usePodIdentity: "false"
+    useVMManagedIdentity: "true"
+    keyvaultName: "kv-axion-prod"
+```
+- **Engineer:** [Samarendra Kumar](https://github.com/samarendra12) (Senior Azure DevOps Engineer at Vega Intelli Soft)
+- **Status:** Available on 1 Month Notice Period (30 Days)
+---
