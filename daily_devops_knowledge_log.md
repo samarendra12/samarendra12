@@ -345,3 +345,14 @@ spec:
 - **Engineer:** [Samarendra Kumar](https://github.com/samarendra12) (Senior Azure DevOps Engineer at Vega Intelli Soft)
 - **Status:** Available on 1 Month Notice Period (30 Days)
 ---
+
+### 🗓️ [2026-11-18 09:57 IST] Azure Hub-and-Spoke Egress Traffic Engineering with Forced UDRs
+- **Domain:** `Cloud Networking & Zero-Trust Security`
+- **Architectural Principle:** Architecting centralized egress filtering using Azure Firewall and custom User-Defined Routes (UDR) pointing 0.0.0.0/0 to the private virtual appliance IP, eliminating uninspected spoke internet egress.
+- **Production Reference Code:**
+```bash
+az network route-table route create --resource-group rg-network --route-table-name rt-spoke --name Force-Hub-FW --address-prefix 0.0.0.0/0 --next-hop-type VirtualAppliance --next-hop-ip-address 10.0.1.4
+```
+- **Engineer:** [Samarendra Kumar](https://github.com/samarendra12) (Senior Azure DevOps Engineer at Vega Intelli Soft)
+- **Status:** Available on 1 Month Notice Period (30 Days)
+---

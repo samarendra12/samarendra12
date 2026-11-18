@@ -28,9 +28,9 @@
 </div>
 
 <!-- DAILY_SPOTLIGHT_START -->
-> ### ⚡ Daily Cloud Platform Architecture Spotlight • 2026-11-17
-> **Active Focus:** `Zero-Trust Secret Injection Using Azure Key Vault CSI Driver in AKS` (Cloud Security & Identity)  
-> *Eliminating hardcoded secrets from environment variables and config maps by mounting Azure Key Vault secrets as ephemeral in-memory tmpfs volumes using Managed Identity.*  
+> ### ⚡ Daily Cloud Platform Architecture Spotlight • 2026-11-18
+> **Active Focus:** `Azure Hub-and-Spoke Egress Traffic Engineering with Forced UDRs` (Cloud Networking & Zero-Trust Security)  
+> *Architecting centralized egress filtering using Azure Firewall and custom User-Defined Routes (UDR) pointing 0.0.0.0/0 to the private virtual appliance IP, eliminating uninspected spoke internet egress.*  
 > 📌 *Senior Azure DevOps Engineer at **Vega Intelli Soft Pvt. Ltd.** • Available on **1 Month Notice Period (30 Days)*** • [Explore Architecture Log ➔](daily_devops_knowledge_log.md)
 <!-- DAILY_SPOTLIGHT_END -->
 
