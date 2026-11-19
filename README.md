@@ -28,9 +28,9 @@
 </div>
 
 <!-- DAILY_SPOTLIGHT_START -->
-> ### ⚡ Daily Cloud Platform Architecture Spotlight • 2026-11-18
-> **Active Focus:** `Azure Hub-and-Spoke Egress Traffic Engineering with Forced UDRs` (Cloud Networking & Zero-Trust Security)  
-> *Architecting centralized egress filtering using Azure Firewall and custom User-Defined Routes (UDR) pointing 0.0.0.0/0 to the private virtual appliance IP, eliminating uninspected spoke internet egress.*  
+> ### ⚡ Daily Cloud Platform Architecture Spotlight • 2026-11-19
+> **Active Focus:** `AKS Pod Eviction Resilience via LimitRanges & ResourceQuotas` (Kubernetes Orchestration)  
+> *Preventing noisy neighbor memory starvation and sudden pod OOMKills in AKS by configuring explicit container CPU/memory requests, limits, and cluster-level LimitRanges.*  
 > 📌 *Senior Azure DevOps Engineer at **Vega Intelli Soft Pvt. Ltd.** • Available on **1 Month Notice Period (30 Days)*** • [Explore Architecture Log ➔](daily_devops_knowledge_log.md)
 <!-- DAILY_SPOTLIGHT_END -->
 
