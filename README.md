@@ -28,9 +28,9 @@
 </div>
 
 <!-- DAILY_SPOTLIGHT_START -->
-> ### ⚡ Daily Cloud Platform Architecture Spotlight • 2026-11-22
-> **Active Focus:** `Terraform Remote State Lease Locking in Azure Blob Storage` (Infrastructure as Code)  
-> *Hardening collaborative Terraform workflows across distributed engineering teams by utilizing native Azure Blob leases for distributed mutex locking and Blob versioning for point-in-time disaster recovery.*  
+> ### ⚡ Daily Cloud Platform Architecture Spotlight • 2026-11-24
+> **Active Focus:** `Zero-Trust Secret Injection Using Azure Key Vault CSI Driver in AKS` (Cloud Security & Identity)  
+> *Eliminating hardcoded secrets from environment variables and config maps by mounting Azure Key Vault secrets as ephemeral in-memory tmpfs volumes using Managed Identity.*  
 > 📌 *Senior Azure DevOps Engineer at **Vega Intelli Soft Pvt. Ltd.** • Available on **1 Month Notice Period (30 Days)*** • [Explore Architecture Log ➔](daily_devops_knowledge_log.md)
 <!-- DAILY_SPOTLIGHT_END -->
 

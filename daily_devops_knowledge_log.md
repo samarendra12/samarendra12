@@ -426,3 +426,29 @@ terraform {
 - **Engineer:** [Samarendra Kumar](https://github.com/samarendra12) (Senior Azure DevOps Engineer at Vega Intelli Soft)
 - **Status:** Available on 1 Month Notice Period (30 Days)
 ---
+
+### 🗓️ [2026-11-22] Production Cloud Architecture Curation
+- **Focus:** Declarative GitOps Continuous Delivery & Zero-Trust Hub-and-Spoke Networking
+- **Status:** Validated for Enterprise Deployment
+- **Engineer:** Samarendra Kumar | Senior Azure DevOps Engineer (Vega Intelli Soft)
+---
+
+### 🗓️ [2026-11-24 09:56 IST] Zero-Trust Secret Injection Using Azure Key Vault CSI Driver in AKS
+- **Domain:** `Cloud Security & Identity`
+- **Architectural Principle:** Eliminating hardcoded secrets from environment variables and config maps by mounting Azure Key Vault secrets as ephemeral in-memory tmpfs volumes using Managed Identity.
+- **Production Reference Code:**
+```bash
+apiVersion: secrets-store.csi.x-k8s.io/v1
+kind: SecretProviderClass
+metadata:
+  name: azure-kv-sync
+spec:
+  provider: azure
+  parameters:
+    usePodIdentity: "false"
+    useVMManagedIdentity: "true"
+    keyvaultName: "kv-axion-prod"
+```
+- **Engineer:** [Samarendra Kumar](https://github.com/samarendra12) (Senior Azure DevOps Engineer at Vega Intelli Soft)
+- **Status:** Available on 1 Month Notice Period (30 Days)
+---
