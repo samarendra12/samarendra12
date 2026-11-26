@@ -472,3 +472,30 @@ spec:
 - **Engineer:** [Samarendra Kumar](https://github.com/samarendra12) (Senior Azure DevOps Engineer at Vega Intelli Soft)
 - **Status:** Available on 1 Month Notice Period (30 Days)
 ---
+
+### 🗓️ [2026-11-24] Production Cloud Architecture Curation
+- **Focus:** Declarative GitOps Continuous Delivery & Zero-Trust Hub-and-Spoke Networking
+- **Status:** Validated for Enterprise Deployment
+- **Engineer:** Samarendra Kumar | Senior Azure DevOps Engineer (Vega Intelli Soft)
+---
+
+### 🗓️ [2026-11-26 08:46 IST] AKS Pod Eviction Resilience via LimitRanges & ResourceQuotas
+- **Domain:** `Kubernetes Orchestration`
+- **Architectural Principle:** Preventing noisy neighbor memory starvation and sudden pod OOMKills in AKS by configuring explicit container CPU/memory requests, limits, and cluster-level LimitRanges.
+- **Production Reference Code:**
+```bash
+apiVersion: v1
+kind: LimitRange
+metadata:
+  name: mem-limit-range
+spec:
+  limits:
+  - default:
+      memory: 512Mi
+    defaultRequest:
+      memory: 256Mi
+    type: Container
+```
+- **Engineer:** [Samarendra Kumar](https://github.com/samarendra12) (Senior Azure DevOps Engineer at Vega Intelli Soft)
+- **Status:** Available on 1 Month Notice Period (30 Days)
+---
