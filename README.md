@@ -28,9 +28,9 @@
 </div>
 
 <!-- DAILY_SPOTLIGHT_START -->
-> ### ⚡ Daily Cloud Platform Architecture Spotlight • 2026-11-29
-> **Active Focus:** `Terraform Remote State Lease Locking in Azure Blob Storage` (Infrastructure as Code)  
-> *Hardening collaborative Terraform workflows across distributed engineering teams by utilizing native Azure Blob leases for distributed mutex locking and Blob versioning for point-in-time disaster recovery.*  
+> ### ⚡ Daily Cloud Platform Architecture Spotlight • 2026-11-30
+> **Active Focus:** `FinOps Cloud Cost Optimization with AKS Spot Node Pools & VM Scheduling` (FinOps & Cloud Economics)  
+> *Achieving 38% non-production cloud cost reduction ($140K/yr savings) by moving asynchronous batch workloads to AKS Spot node pools and scheduling off-hour VM deallocations via PowerShell runbooks.*  
 > 📌 *Senior Azure DevOps Engineer at **Vega Intelli Soft Pvt. Ltd.** • Available on **1 Month Notice Period (30 Days)*** • [Explore Architecture Log ➔](daily_devops_knowledge_log.md)
 <!-- DAILY_SPOTLIGHT_END -->
 
