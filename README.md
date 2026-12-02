@@ -28,9 +28,9 @@
 </div>
 
 <!-- DAILY_SPOTLIGHT_START -->
-> ### ⚡ Daily Cloud Platform Architecture Spotlight • 2026-11-30
-> **Active Focus:** `FinOps Cloud Cost Optimization with AKS Spot Node Pools & VM Scheduling` (FinOps & Cloud Economics)  
-> *Achieving 38% non-production cloud cost reduction ($140K/yr savings) by moving asynchronous batch workloads to AKS Spot node pools and scheduling off-hour VM deallocations via PowerShell runbooks.*  
+> ### ⚡ Daily Cloud Platform Architecture Spotlight • 2026-12-02
+> **Active Focus:** `Azure Hub-and-Spoke Egress Traffic Engineering with Forced UDRs` (Cloud Networking & Zero-Trust Security)  
+> *Architecting centralized egress filtering using Azure Firewall and custom User-Defined Routes (UDR) pointing 0.0.0.0/0 to the private virtual appliance IP, eliminating uninspected spoke internet egress.*  
 > 📌 *Senior Azure DevOps Engineer at **Vega Intelli Soft Pvt. Ltd.** • Available on **1 Month Notice Period (30 Days)*** • [Explore Architecture Log ➔](daily_devops_knowledge_log.md)
 <!-- DAILY_SPOTLIGHT_END -->
 
